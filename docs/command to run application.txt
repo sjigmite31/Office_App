@@ -1,0 +1,2 @@
+cd "D:\TFS PROJECTS\PCPL Documents\PCPL_Mumbai_Software_Source\Office_App"
+C:\Users\sudam\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\python.exe app/server.py

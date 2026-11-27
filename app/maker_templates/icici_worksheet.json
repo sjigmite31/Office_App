@@ -1,0 +1,308 @@
+[
+  {
+    "key": "applicant",
+    "label": "Applicant name",
+    "row": 0,
+    "cell": 1
+  },
+  {
+    "key": "owner",
+    "label": "Owner as per documents",
+    "row": 1,
+    "cell": 1
+  },
+  {
+    "key": "site_address",
+    "label": "Site address from engineer data",
+    "row": 2,
+    "cell": 1
+  },
+  {
+    "key": "pincode",
+    "label": "Pincode",
+    "row": 3,
+    "cell": 1
+  },
+  {
+    "key": "state",
+    "label": "State",
+    "row": 4,
+    "cell": 1
+  },
+  {
+    "key": "city",
+    "label": "City",
+    "row": 5,
+    "cell": 1
+  },
+  {
+    "key": "district",
+    "label": "District",
+    "row": 6,
+    "cell": 1
+  },
+  {
+    "key": "taluka",
+    "label": "Taluka",
+    "row": 7,
+    "cell": 1
+  },
+  {
+    "key": "village",
+    "label": "Village",
+    "row": 8,
+    "cell": 1
+  },
+  {
+    "key": "locality",
+    "label": "Locality",
+    "row": 9,
+    "cell": 1
+  },
+  {
+    "key": "road",
+    "label": "Street and road name",
+    "row": 10,
+    "cell": 1
+  },
+  {
+    "key": "landmark",
+    "label": "Landmark",
+    "row": 11,
+    "cell": 1
+  },
+  {
+    "key": "coordinates",
+    "label": "Latitude and longitude explicitly recorded",
+    "row": 12,
+    "cell": 1
+  },
+  {
+    "key": "society",
+    "label": "Project or society",
+    "row": 13,
+    "cell": 1
+  },
+  {
+    "key": "property_type",
+    "label": "Residential or non residential",
+    "row": 14,
+    "cell": 1
+  },
+  {
+    "key": "property_subtype",
+    "label": "Flat plot bungalow or other subtype",
+    "row": 15,
+    "cell": 1
+  },
+  {
+    "key": "building",
+    "label": "Building or wing",
+    "row": 16,
+    "cell": 1
+  },
+  {
+    "key": "unit",
+    "label": "Unit and floor",
+    "row": 17,
+    "cell": 1
+  },
+  {
+    "key": "survey",
+    "label": "Revenue record survey CTS number",
+    "row": 18,
+    "cell": 1
+  },
+  {
+    "key": "locality_class",
+    "label": "Class of locality",
+    "row": 21,
+    "cell": 1
+  },
+  {
+    "key": "sanction_usage",
+    "label": "Sanction usage supported by documents",
+    "row": 22,
+    "cell": 1
+  },
+  {
+    "key": "actual_usage",
+    "label": "Actual usage from engineer data",
+    "row": 23,
+    "cell": 1
+  },
+  {
+    "key": "structure",
+    "label": "Structure type",
+    "row": 24,
+    "cell": 1
+  },
+  {
+    "key": "floors",
+    "label": "Building floor configuration",
+    "row": 25,
+    "cell": 1
+  },
+  {
+    "key": "configuration",
+    "label": "Flat configuration",
+    "row": 26,
+    "cell": 1
+  },
+  {
+    "key": "society_registered",
+    "label": "Society registration evidence",
+    "row": 27,
+    "cell": 1
+  },
+  {
+    "key": "road_width",
+    "label": "Access road width in feet",
+    "row": 28,
+    "cell": 1
+  },
+  {
+    "key": "construction_status",
+    "label": "Construction status",
+    "row": 29,
+    "cell": 1
+  },
+  {
+    "key": "tenure",
+    "label": "Freehold or leasehold as documented",
+    "row": 30,
+    "cell": 1
+  },
+  {
+    "key": "occupancy",
+    "label": "Occupant name tenancy and occupied since",
+    "row": 31,
+    "cell": 1
+  },
+  {
+    "key": "construction_stage",
+    "label": "Stage of construction",
+    "row": 33,
+    "cell": 1
+  },
+  {
+    "key": "ownership_document",
+    "label": "Ownership document reference date parties and source",
+    "row": 43,
+    "cell": 1
+  },
+  {
+    "key": "cc_oc",
+    "label": "CC and OC reference date issuing authority",
+    "row": 44,
+    "cell": 1
+  },
+  {
+    "key": "approved_plan",
+    "label": "Approved plan reference date authority",
+    "row": 45,
+    "cell": 1
+  },
+  {
+    "key": "tax_bill",
+    "label": "Property tax document reference date authority",
+    "row": 46,
+    "cell": 1
+  },
+  {
+    "key": "share_certificate",
+    "label": "Share certificate reference date holder",
+    "row": 47,
+    "cell": 1
+  },
+  {
+    "key": "area_measured",
+    "label": "Measured area with area basis and unit",
+    "row": 50,
+    "cell": 1
+  },
+  {
+    "key": "area_document",
+    "label": "Documented area with area basis and unit",
+    "row": 51,
+    "cell": 1
+  },
+  {
+    "key": "area_considered",
+    "label": "Area proposed for valuation with basis and reason; no inferred conversion",
+    "row": 52,
+    "cell": 1
+  },
+  {
+    "key": "age",
+    "label": "Building age years with evidence",
+    "row": 32,
+    "cell": 1
+  },
+  {
+    "key": "residual_age",
+    "label": "Residual age years only if explicitly supported",
+    "row": 32,
+    "cell": 3
+  },
+  {
+    "key": "completion",
+    "label": "Construction completion percent from engineer",
+    "row": 34,
+    "cell": 1
+  },
+  {
+    "key": "recommendation",
+    "label": "Disbursement recommendation percent only if supplied",
+    "row": 34,
+    "cell": 2
+  },
+  {
+    "key": "document_east",
+    "label": "Document boundary east",
+    "row": 39,
+    "cell": 0
+  },
+  {
+    "key": "document_west",
+    "label": "Document boundary west",
+    "row": 39,
+    "cell": 1
+  },
+  {
+    "key": "document_north",
+    "label": "Document boundary north",
+    "row": 39,
+    "cell": 2
+  },
+  {
+    "key": "document_south",
+    "label": "Document boundary south",
+    "row": 39,
+    "cell": 3
+  },
+  {
+    "key": "site_east",
+    "label": "Site boundary east",
+    "row": 41,
+    "cell": 0
+  },
+  {
+    "key": "site_west",
+    "label": "Site boundary west",
+    "row": 41,
+    "cell": 1
+  },
+  {
+    "key": "site_north",
+    "label": "Site boundary north",
+    "row": 41,
+    "cell": 2
+  },
+  {
+    "key": "site_south",
+    "label": "Site boundary south",
+    "row": 41,
+    "cell": 3
+  }
+]

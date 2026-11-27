@@ -1,0 +1,303 @@
+{
+  "sources": [
+    {
+      "owner": "NOVITA",
+      "file": "BackOffice/NOVITA_Allocation.xlsx",
+      "banks": [
+        "SMFG",
+        "TATA Capital",
+        "Kotak Mahindra Prime",
+        "CAPITAL INDIA",
+        "SAMMAN CAPITAL",
+        "KOTAK BANK"
+      ]
+    },
+    {
+      "owner": "SUMIT",
+      "file": "BackOffice/SUMIT_Allocation.xlsx",
+      "banks": [
+        "Bajaj Prime",
+        "Bajaj Stage Updation",
+        "Bajaj Finance NPA",
+        "Bajaj NRP",
+        "CENT Bank",
+        "Capri Global Finance"
+      ]
+    },
+    {
+      "owner": "ANKIT",
+      "file": "BackOffice/ANKIT_Allocation.xlsx",
+      "banks": [
+        "Equitas",
+        "Piramal OTS",
+        "Piramal APF",
+        "RamKrishna Pure Finance",
+        "Hinduja Leyland",
+        "Hinduja Housing Finance",
+        "SCB Goregaon",
+        "SCB SME",
+        "ICICI Housing Finance Limited",
+        "PNB NPA",
+        "PNB Roshini",
+        "PNB Housing",
+        "AU Bank",
+        "Sundaram Home Finance",
+        "Bandhan Bank",
+        "UGRO Capital",
+        "Nido Home Finance",
+        "ART Housing Finance Ltd",
+        "BANK OF MAHARASHTRA",
+        "CENTRAL BANK OF INDIA",
+        "MOTILAL OSWAL",
+        "PIRAMAL FRESH",
+        "Protium Finance"
+      ]
+    },
+    {
+      "owner": "PRATHAM",
+      "file": "BackOffice/PRATHAM_Allocation.xlsx",
+      "banks": [
+        "Aditya Birla",
+        "DCB",
+        "IIFL",
+        "Accredut Finance",
+        "Ambit Finvest",
+        "Arka Fincap",
+        "Niwas Housing Finance",
+        "Singularity Creditworld",
+        "Tyger Home Finance"
+      ]
+    },
+    {
+      "owner": "GEETANJALI",
+      "file": "BackOffice/GEETANJALI_Allocation.xlsx",
+      "banks": [
+        "ICICI Bank",
+        "IDFC FIRST Bank",
+        "HDB Financial Services",
+        "RBL Bank",
+        "Muthoot Fincorp",
+        "TJSB Bank",
+        "Religare Finance",
+        "HSBC",
+        "CREDIT SAISON",
+        "Fedbank Financial Services Limited",
+        "IDFC AUDIT",
+        "IDFC Audit NPA",
+        "IDFC PROJECT MONITORING",
+        "Jana Small Financial Service",
+        "MUTHOOT FINANCE LTD"
+      ]
+    },
+    {
+      "owner": "BHAVESH KOTRIK",
+      "file": "BackOffice/BHAVESH_KOTRIK_Allocation.xlsx",
+      "banks": [
+        "Centrum",
+        "Saraswat Bank",
+        "Mas Finance"
+      ]
+    }
+  ],
+  "people": [
+    [
+      "AMIT APTWARDHAN",
+      "CHECKER"
+    ],
+    [
+      "RAMESH GUPTA",
+      "CHECKER"
+    ],
+    [
+      "KASHINATH UGALE",
+      "CHECKER"
+    ],
+    [
+      "ISHITA PEDNEKAR",
+      "MAKER"
+    ],
+    [
+      "SHRUTIKA GURAV",
+      "MAKER"
+    ],
+    [
+      "TEJASSINGH JAMDAR",
+      "MAKER"
+    ],
+    [
+      "NEETU PRAJAPATI",
+      "MAKER"
+    ],
+    [
+      "DIKSHA PATIL",
+      "MAKER"
+    ],
+    [
+      "SWAPNIL KHUNE",
+      "MAKER"
+    ],
+    [
+      "AMIT KUMBHAR",
+      "MAKER"
+    ],
+    [
+      "SANTOSH GAIKWAD",
+      "MAKER"
+    ],
+    [
+      "HARIDAS MOLAWADE",
+      "MAKER"
+    ],
+    [
+      "MADHURI VHATKAR",
+      "MAKER"
+    ],
+    [
+      "Jaya Sharma",
+      "MAKER /CHECKER"
+    ]
+  ],
+  "engineers": [
+    [
+      "Dayanand Bhimrao Sawant",
+      ""
+    ],
+    [
+      "Kalpesh Kamlakar Raut",
+      ""
+    ],
+    [
+      "Mahesh Prakash Shinde",
+      ""
+    ],
+    [
+      "Tazeem Hasan Fanaskar",
+      ""
+    ],
+    [
+      "Hitesh Kumar Sahu",
+      ""
+    ],
+    [
+      "Shankar Manekar",
+      ""
+    ],
+    [
+      "Ankit Kandu",
+      ""
+    ],
+    [
+      "Satish Tupe",
+      ""
+    ],
+    [
+      "Ashish Kadu",
+      ""
+    ],
+    [
+      "Vikram Khambal",
+      ""
+    ],
+    [
+      "Parag Hindlekar",
+      ""
+    ],
+    [
+      "Bhavesh Naik",
+      ""
+    ],
+    [
+      "Gaurav Naik",
+      ""
+    ],
+    [
+      "Shubham Sonvatkar",
+      ""
+    ],
+    [
+      "Bhavesh Kotrik",
+      ""
+    ],
+    [
+      "Ankur Saroj",
+      ""
+    ],
+    [
+      "Pratik Sase",
+      ""
+    ],
+    [
+      "Krish Vaity",
+      ""
+    ],
+    [
+      "Praful Bos",
+      ""
+    ]
+  ],
+  "originalHeaders": [
+    "Sr Number",
+    "Ref No.",
+    "Bank Ref No/LAN No",
+    "Product/Case Type",
+    "Coustomer  Name",
+    "Address",
+    "Location",
+    "Ini. Date",
+    "Ini. Time",
+    "Doc. Rec. Date",
+    "Dt of Visit",
+    "Reason Of Visit Delay",
+    "Site Engg Name",
+    "Site Engineer Number",
+    "Data Received (Y/N)",
+    "WhatsApp Visit Link",
+    "Maker Name",
+    "Checker Name",
+    "Bank Submiision Date",
+    "Photo & Data Folder Link",
+    "Document Folder Link"
+  ],
+  "headers": [
+    "Sr Number",
+    "Ref No.",
+    "Bank Ref No / LAN No",
+    "Product / Case Type",
+    "Customer Name",
+    "Property Address",
+    "Location",
+    "Contact Person Name",
+    "Contact Number",
+    "Initiation Date",
+    "Initiation Time",
+    "Documents Received Date",
+    "Date of Visit",
+    "Reason for Visit Delay",
+    "Site Engineer Name",
+    "Site Engineer Number",
+    "Data Received (Y/N)",
+    "Send WhatsApp",
+    "Maker Name",
+    "Checker Name",
+    "Bank Submission Date",
+    "Photo and Data Folder Link",
+    "Document Folder Link",
+    "Bank Name",
+    "Case ID",
+    "Case Status",
+    "Maker Allocation Date",
+    "Checker Allocation Date",
+    "Bank Query / Revision Details",
+    "Query / Revision Status",
+    "Revised Submission Date",
+    "Closure Date",
+    "Remarks",
+    "Back Office"
+  ],
+  "capacity": 500,
+  "masterCapacity": 3000,
+  "master": "PCPL_Consolidated.xlsx",
+  "intervalSeconds": 60,
+  "projectVersion": "6-office-2026-10-30",
+  "sourcesCount": 6
+}
